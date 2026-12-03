@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>年末年始の講座・試験特集 2026-2027｜一般社団法人ウェブ解析士協会</title>
+<meta name="description" content="2026年12月〜2027年1月に開催・申込できるウェブ解析士協会の講座と認定試験を日付順にまとめました。各日程からそのまま申し込めます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#00A5B5;
+    --teal-deep:#06808F;
+    --teal-pale:#E4F6F8;
+    --mint:#EFFAFB;
+    --yellow:#FFD23F;
+    --orange:#FF8A2B;
+    --coral:#FF5A5F;
+    --ink:#12333A;
+    --gray:#5D7279;
+    --line:#DCEBEE;
+    --white:#fff;
+    --r:22px;
+    --shadow:0 10px 30px rgba(0,90,105,.10);
+    --shadow-s:0 4px 14px rgba(0,90,105,.09);
+    --round:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+    --gothic:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--white);color:var(--ink);
+    font-family:var(--gothic);font-size:16px;line-height:1.85;
+    font-feature-settings:"palt" 1;
+    overflow-x:hidden;
+  }
+  a{color:inherit}
+  .wrap{width:min(1080px,calc(100% - 40px));margin-inline:auto}
+
+  /* ---------------- nav ---------------- */
+  .nav{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav .wrap{display:flex;align-items:center;gap:16px;height:66px}
+  .brand{display:flex;align-items:baseline;gap:9px;font-family:var(--round);font-weight:900;font-size:17px;letter-spacing:.02em}
+  .brand .m{color:var(--teal)}
+  .brand small{font-family:var(--mono);font-weight:500;font-size:10px;letter-spacing:.18em;color:#8FA6AC}
+  .nav .spacer{flex:1}
+  .nav a.pill{
+    font-size:13px;font-weight:700;text-decoration:none;
+    background:var(--yellow);color:#4A3600;padding:10px 20px;border-radius:999px;white-space:nowrap;
+    box-shadow:0 3px 0 #E0B21F; transition:transform .15s, box-shadow .15s;
+  }
+  .nav a.pill:hover{transform:translateY(1px);box-shadow:0 2px 0 #E0B21F}
+
+  /* ---------------- hero ---------------- */
+  .hero{
+    position:relative;padding:56px 0 0;
+    background:
+      radial-gradient(900px 420px at 82% -8%, #D7F2F5 0%, rgba(215,242,245,0) 62%),
+      linear-gradient(180deg,#F4FCFD 0%, #FFFFFF 68%);
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;left:-12%;right:-12%;top:150px;height:96px;
+    background:var(--teal-pale);transform:rotate(-4deg);z-index:0;
+  }
+  .hero .wrap{position:relative;z-index:1}
+
+  .tag-top{
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--teal);color:#fff;font-weight:700;font-size:12.5px;letter-spacing:.06em;
+    padding:7px 18px;border-radius:999px;margin:0 0 22px;
+    box-shadow:0 4px 0 #007786;
+  }
+  .tag-top .dot{width:6px;height:6px;border-radius:50%;background:#fff;display:block}
+
+  h1{
+    font-family:var(--round);font-weight:900;
+    font-size:clamp(38px,6.4vw,70px);line-height:1.24;letter-spacing:-.01em;
+    margin:0 0 20px;color:var(--ink);
+  }
+  h1 .hl{
+    color:var(--teal);
+    background:linear-gradient(transparent 70%, var(--yellow) 70%, var(--yellow) 97%, transparent 97%);
+    padding:0 .05em;
+  }
+  h1 .br{display:inline-block}
+  .lede{max-width:34em;margin:0 0 30px;font-size:15px;line-height:2.05;color:var(--gray)}
+
+  .hero-stats{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 34px}
+  .stat{
+    background:#fff;border:2px solid var(--line);border-radius:18px;
+    padding:14px 20px;min-width:150px;box-shadow:var(--shadow-s);
+  }
+  .stat .n{font-family:var(--round);font-weight:900;font-size:26px;line-height:1.2;color:var(--teal);display:block}
+  .stat .l{font-size:11.5px;color:var(--gray);letter-spacing:.04em}
+
+  /* deadline card */
+  .deadline{
+    display:grid;grid-template-columns:auto 1fr auto;gap:0;align-items:center;
+    background:#fff;border:3px solid var(--coral);border-radius:var(--r);
+    box-shadow:0 10px 0 rgba(255,90,95,.16);
+    overflow:hidden;margin:0 0 -34px;
+  }
+  .deadline .when{
+    background:var(--coral);color:#fff;padding:20px 26px;text-align:center;
+    font-family:var(--round);
+  }
+  .deadline .when .d{display:block;font-size:34px;font-weight:800;line-height:1.1;letter-spacing:.01em}
+  .deadline .when .t{display:block;font-size:11px;letter-spacing:.14em;opacity:.9;margin-top:4px}
+  .deadline .what{padding:18px 24px}
+  .deadline .what .k{font-weight:700;font-size:14.5px;margin:0 0 4px}
+  .deadline .what .s{font-size:12.5px;color:var(--gray);margin:0}
+  .deadline .cd{
+    padding:0 26px;text-align:right;font-family:var(--mono);font-size:12px;color:var(--gray);
+    white-space:nowrap;
+  }
+  .deadline .cd b{font-size:20px;color:var(--coral);font-weight:600}
+
+  /* ---------------- ticker ---------------- */
+  .ticker{
+    background:var(--teal);color:#fff;padding:0;overflow:hidden;
+    margin-top:64px;transform:rotate(-1.2deg) scale(1.03);
+    box-shadow:0 6px 0 #007E8C;
+  }
+  .ticker-track{
+    display:flex;gap:0;width:max-content;
+    animation:slide 42s linear infinite;
+  }
+  .ticker:hover .ticker-track{animation-play-state:paused}
+  .ticker span{
+    font-family:var(--round);font-weight:700;font-size:14px;letter-spacing:.06em;
+    padding:11px 26px;white-space:nowrap;display:inline-flex;align-items:center;gap:14px;
+  }
+  .ticker span::after{content:"◆";font-size:9px;opacity:.55}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ---------------- filter ---------------- */
+  .filters{padding:44px 0 0}
+  .filters .inner{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+  .filters .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:#9BB0B6;margin-right:4px}
+  .chip{
+    appearance:none;cursor:pointer;border:2px solid var(--line);background:#fff;
+    border-radius:999px;padding:8px 18px;font-family:var(--gothic);font-weight:700;
+    font-size:13px;color:var(--gray);transition:all .15s;
+  }
+  .chip:hover{border-color:var(--teal);color:var(--teal)}
+  .chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff;box-shadow:0 3px 0 #007E8C}
+  .filters .count{margin-left:auto;font-family:var(--mono);font-size:11px;color:#9BB0B6}
+
+  /* ---------------- head ---------------- */
+  .sec-head{padding:56px 0 26px}
+  .sec-head .kicker{
+    display:inline-block;background:var(--teal-pale);color:var(--teal-deep);
+    font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;font-weight:600;
+    padding:5px 12px;border-radius:999px;margin:0 0 14px;
+  }
+  h2{
+    font-family:var(--round);font-weight:900;font-size:clamp(24px,3.6vw,34px);
+    line-height:1.45;margin:0 0 10px;color:var(--ink);
+  }
+  h2 em{font-style:normal;color:var(--teal)}
+  .sec-head p.desc{margin:0;font-size:14px;color:var(--gray);max-width:44em}
+
+  /* ---------------- cards ---------------- */
+  .list{display:flex;flex-direction:column;gap:14px;margin-top:8px}
+  .row{
+    display:grid;grid-template-columns:150px 1fr auto;gap:0;align-items:center;
+    background:#fff;border:2px solid var(--line);border-radius:var(--r);
+    padding:18px 22px;transition:transform .15s, box-shadow .15s, border-color .15s;
+  }
+  .row:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#BCE4EA}
+  .row[hidden]{display:none}
+  .row .date{display:flex;flex-direction:column;gap:2px;align-items:flex-start}
+  .row .date .md{
+    font-family:var(--round);font-weight:900;font-size:30px;line-height:1.05;
+    color:var(--teal);letter-spacing:.01em;
+  }
+  .row.exam .date .md{color:var(--coral)}
+  .row .date .you{font-size:11px;color:var(--gray);letter-spacing:.1em}
+  .row .date .time{
+    font-family:var(--mono);font-size:11px;color:var(--gray);margin-top:4px;
+    background:var(--teal-pale);color:var(--teal-deep);padding:2px 7px;border-radius:6px;
+  }
+  .row.exam .date .time{background:#FFECEC;color:#C7444A}
+  .row .main{padding:0 20px 0 6px;min-width:0}
+  .badge{
+    display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;
+    padding:3px 10px;border-radius:999px;margin-bottom:7px;
+  }
+  .badge.b-exam{background:#FFECEC;color:#C7444A}
+  .badge.b-dead{background:var(--coral);color:#fff}
+  .badge.b-course{background:var(--teal-pale);color:var(--teal-deep)}
+  .badge.b-od{background:#FFF3D4;color:#9A6B00}
+  .row h3{
+    font-family:var(--gothic);font-weight:900;font-size:17.5px;line-height:1.55;
+    margin:0 0 4px;letter-spacing:.01em;
+  }
+  .row .meta{margin:0;font-size:12.5px;color:var(--gray);line-height:1.75}
+  .row .note{margin:3px 0 0;font-size:12px;color:#8AA0A6}
+  .row .price{
+    margin:7px 0 0;font-family:var(--round);font-weight:700;font-size:16px;color:var(--ink);
+  }
+  .row .price small{font-family:var(--gothic);font-weight:500;font-size:11.5px;color:var(--gray);margin-left:6px}
+  .go{white-space:nowrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+    background:linear-gradient(180deg,#19BAC8,#0397A7);color:#fff;
+    font-family:var(--gothic);font-weight:900;font-size:13.5px;letter-spacing:.02em;
+    padding:12px 20px;border-radius:999px;
+    box-shadow:0 4px 0 #006E7B;
+    transition:transform .12s, box-shadow .12s, background .12s;
+  }
+  .btn:hover{transform:translateY(2px);box-shadow:0 2px 0 #006E7B;background:linear-gradient(180deg,#0FB0BE,#028A99)}
+  .btn .arw{font-family:var(--mono);font-weight:600}
+  .btn.teal{background:linear-gradient(180deg,#19BAC8,#0397A7);color:#fff;box-shadow:0 4px 0 #006E7B}
+  .btn.teal:hover{box-shadow:0 2px 0 #006E7B}
+  .btn.line{background:#fff;color:var(--teal-deep);border:2px solid var(--teal);box-shadow:0 4px 0 rgba(0,165,181,.22)}
+  .btn.line:hover{box-shadow:0 2px 0 rgba(0,165,181,.22)}
+
+  .more-note{text-align:center;font-size:12.5px;color:#8AA0A6;margin:26px 0 0}
+  .more-note a{color:var(--teal-deep);text-decoration:underline;text-underline-offset:4px;font-weight:700}
+
+  /* ---------------- ondemand ---------------- */
+  .od{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:10px}
+  .od-card{
+    border-radius:var(--r);padding:26px 24px;display:flex;flex-direction:column;gap:6px;
+    border:2px solid transparent;
+  }
+  .od-card:nth-child(1){background:var(--teal-pale);border-color:#C3E9EE}
+  .od-card:nth-child(2){background:#FFF7DC;border-color:#F6E3A8}
+  .od-card:nth-child(3){background:#FFF0EC;border-color:#FBD6CC}
+  .od-card .k{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:#7E979D}
+  .od-card h3{font-family:var(--gothic);font-weight:900;font-size:16px;line-height:1.55;margin:0}
+  .od-card p{margin:0;font-size:12.5px;color:#54707A;line-height:1.8}
+  .od-card .price{font-family:var(--round);font-weight:900;font-size:16px;margin-top:auto;padding-top:10px}
+  .od-card a{align-self:flex-start;margin-top:12px}
+
+  /* ---------------- price ---------------- */
+  .pricebox{
+    margin-top:72px;background:linear-gradient(180deg,#F4FCFD,#FFFFFF);
+    border:2px solid var(--line);border-radius:28px;padding:38px 36px;
+    display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;
+    position:relative;overflow:hidden;
+  }
+  .pricebox::before{
+    content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;
+    background:var(--yellow);opacity:.28;
+  }
+  .pricebox .txt{position:relative}
+  .pricebox h3{
+    font-family:var(--round);font-weight:900;font-size:clamp(20px,2.6vw,26px);line-height:1.5;margin:0 0 12px;
+  }
+  .pricebox p{margin:0 0 10px;font-size:13.5px;color:var(--gray);line-height:1.9}
+  .pricebox .fine{font-size:11.5px;color:#9BB0B6;margin:0}
+  .plist{list-style:none;margin:0;padding:0;position:relative}
+  .plist li{
+    display:flex;justify-content:space-between;align-items:center;gap:14px;
+    background:#fff;border:2px solid var(--line);border-radius:14px;
+    padding:12px 16px;margin-bottom:9px;font-size:13px;
+  }
+  .plist li.big{border-color:var(--coral);background:#FFFAFA}
+  .plist .nm{color:var(--gray);font-size:12.5px}
+  .plist .pr{font-family:var(--round);font-weight:900;white-space:nowrap}
+  .plist .old{color:#A9BCC2;text-decoration:line-through;font-size:12px;font-weight:600}
+  .plist .new{color:var(--coral);font-size:16px}
+
+  /* ---------------- steps ---------------- */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+  .step{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:24px 22px 26px;position:relative}
+  .step .num{
+    width:42px;height:42px;border-radius:50%;background:var(--teal);color:#fff;
+    display:grid;place-items:center;font-family:var(--round);font-weight:900;font-size:17px;
+    margin:-44px 0 14px;box-shadow:0 4px 0 #007E8C;
+  }
+  .step:nth-child(2) .num{background:var(--teal-deep);box-shadow:0 4px 0 #035E69}
+  .step:nth-child(3) .num{background:#5FB8C4;box-shadow:0 4px 0 #3E8F9B}
+  .step h3{font-family:var(--round);font-weight:900;font-size:16px;margin:0 0 6px}
+  .step p{margin:0;font-size:13px;color:var(--gray);line-height:1.85}
+
+  /* ---------------- footer ---------------- */
+  footer{
+    margin-top:84px;background:var(--teal-deep);color:#CFEFF3;padding:40px 0 34px;font-size:12px;
+  }
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap}
+  footer .org{font-family:var(--round);font-weight:900;font-size:15px;color:#fff;margin:0 0 6px}
+  footer .fine{margin:0;font-size:11.5px;color:#A5D6DC;max-width:52em;line-height:1.8}
+  footer a{color:#fff;text-decoration:none;font-weight:700;border-bottom:1px solid rgba(255,255,255,.4)}
+  footer .links{display:flex;gap:20px;flex-wrap:wrap}
+
+  /* ---------------- responsive ---------------- */
+  @media (max-width:900px){
+    .od{grid-template-columns:1fr}
+    .pricebox{grid-template-columns:1fr;gap:24px;padding:30px 24px}
+    .steps{grid-template-columns:1fr;gap:26px}
+    .step .num{margin:0 0 12px}
+  }
+  @media (max-width:720px){
+    .wrap{width:calc(100% - 28px)}
+    .ticker-track{animation:none}
+    .ticker{transform:none;box-shadow:none;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .ticker::-webkit-scrollbar{display:none}
+    .brand small{display:none}
+    .nav .wrap{height:58px}
+    .nav .pill{font-size:12px;padding:8px 14px}
+    .hero{padding-top:36px}
+    .hero::after{display:none}
+    .deadline{grid-template-columns:1fr;gap:0}
+    .deadline .when{display:flex;align-items:center;gap:10px;padding:12px 20px;text-align:left}
+    .deadline .when .d{font-size:26px}
+    .deadline .what{padding:16px 20px}
+    .deadline .cd{padding:0 20px 16px;text-align:left}
+    .row{grid-template-columns:1fr;padding:16px 18px;gap:6px}
+    .row .date{flex-direction:row;align-items:baseline;gap:10px}
+    .row .date .md{font-size:24px}
+    .row .date .time{margin-top:0}
+    .row .main{padding:2px 0 0}
+    .go{margin-top:10px}
+    .btn{width:100%;justify-content:center}
+    .filters .count{width:100%;margin-left:0}
+    .ticker{transform:rotate(-1.6deg) scale(1.05)}
+    footer .wrap{display:block}
+    footer .links{margin-top:16px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+    .ticker-track{animation:none}
+  }
+  :focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:6px}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <span class="brand"><span class="m">WACA</span><small>年末年始特集 2026—2027</small></span>
+    <span class="spacer"></span>
+    <a class="pill" href="https://membership.waca.or.jp/course/" target="_blank" rel="noopener">講座・試験一覧</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="tag-top"><span class="dot"></span>年末年始の講座・試験特集</p>
+    <h1>年の瀬こそ、<br><span class="hl">資格をひとつ。</span></h1>
+    <p class="lede">
+      12月から1月末までの講座と認定試験を、締切の近い順に並べました。
+      気になる日程から、そのまま申し込みページへ進めます。
+    </p>
+
+    <div class="hero-stats">
+      <div class="stat"><span class="n">15</span><span class="l">掲載中の講座・試験</span></div>
+      <div class="stat"><span class="n">7</span><span class="l">締切・開講日のある日</span></div>
+      <div class="stat"><span class="n">¥33,000</span><span class="l">から受講できる講座も</span></div>
+    </div>
+
+    <div class="deadline">
+      <div class="when">
+        <span class="d">12.07</span>
+        <span class="t">MON 23:59</span>
+      </div>
+      <div class="what">
+        <p class="k">認定試験（解析士／広告マネージャー）の申込締切</p>
+        <p class="s">試験期間は12月9日（水）〜12月23日（水）。期間中の好きな日時にオンラインで受験できます。</p>
+      </div>
+      <div class="cd" id="countdown" data-deadline="2026-12-07T23:59:00+09:00">締切まで <b>—</b></div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="ticker">
+      <span>12/07 認定試験 申込締切</span>
+      <span>12/09 試験期間スタート</span>
+      <span>12/20 GA4講座</span>
+      <span>12/26 認定講座 年内最終回</span>
+      <span>12/26 上級ウェブ解析士</span>
+      <span>12/27 上級・GA4</span>
+      <span>01/17 ストラクチャード 2日目</span>
+      <span>01/21 SNSマネージャー</span>
+    </div>
+  </div>
+</header>
+
+<div class="filters">
+  <div class="wrap inner">
+    <span class="lbl">FILTER</span>
+    <button class="chip" type="button" data-filter="all" aria-pressed="true">すべて</button>
+    <button class="chip" type="button" data-filter="exam" aria-pressed="false">試験</button>
+    <button class="chip" type="button" data-filter="course" aria-pressed="false">講座</button>
+    <button class="chip" type="button" data-filter="ondemand" aria-pressed="false">オンデマンド</button>
+    <span class="count" id="count">15件</span>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <div class="sec-head">
+    <span class="kicker">SCHEDULE ／ 12.07 — 01.21</span>
+    <h2>日程が決まっている<em>講座・試験</em></h2>
+    <p class="desc">締切のあるものから順に並んでいます。日程を過ぎたものは掲載していません。</p>
+  </div>
+
+  <div class="list" id="timetable">
+
+    <!-- 12/7 解析士 締切 -->
+    <article class="row exam" data-type="exam">
+      <div class="date"><span class="md">12.07</span><span class="you">月</span><span class="time">23:59</span></div>
+      <div class="main">
+        <span class="badge b-dead">申込締切</span>
+        <h3>ウェブ解析士 認定試験</h3>
+        <p class="meta">試験期間 12/9（水）0:00 — 12/23（水）23:59　｜　オンライン（期間中いつでも受験可）</p>
+        <p class="price">17,600円<small>税込／2027年から28,600円</small></p>
+      </div>
+      <div class="go"><a class="btn" href="https://membership.waca.or.jp/course/exam-wac/61705/" target="_blank" rel="noopener">申し込む<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 12/7 広告 締切 -->
+    <article class="row exam" data-type="exam">
+      <div class="date"><span class="md">12.07</span><span class="you">月</span><span class="time">23:59</span></div>
+      <div class="main">
+        <span class="badge b-dead">申込締切</span>
+        <h3>ウェブ広告マネージャー 認定試験</h3>
+        <p class="meta">試験期間 12/9（水）— 12/23（水）　｜　オンライン（期間中いつでも受験可）</p>
+        <p class="note">受験料・受験環境の詳細は申込ページでご確認ください。</p>
+      </div>
+      <div class="go"><a class="btn" href="https://membership.waca.or.jp/course/ads-beginner-exam/62474/" target="_blank" rel="noopener">申し込む<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 12/9 解析士 試験開始 -->
+    <article class="row exam" data-type="exam">
+      <div class="date"><span class="md">12.09</span><span class="you">水</span><span class="time">0:00</span></div>
+      <div class="main">
+        <span class="badge b-exam">試験</span>
+        <h3>ウェブ解析士 認定試験 試験期間スタート</h3>
+        <p class="meta">12/23（水）23:59まで　｜　オンライン・自宅受験可　｜　申込は12/7（月）で終了</p>
+        <p class="note">2027年からは事前課題レポートとオンライン講習が加わり、受験料も改定されます。</p>
+      </div>
+      <div class="go"><a class="btn line" href="https://membership.waca.or.jp/course/exam-wac/" target="_blank" rel="noopener">試験日程を見る<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 12/9 広告 試験開始 -->
+    <article class="row exam" data-type="exam">
+      <div class="date"><span class="md">12.09</span><span class="you">水</span><span class="time">0:00</span></div>
+      <div class="main">
+        <span class="badge b-exam">試験</span>
+        <h3>ウェブ広告マネージャー 認定試験 試験期間スタート</h3>
+        <p class="meta">12/23（水）23:59まで　｜　オンライン・自宅受験可　｜　申込は12/7（月）で終了</p>
+        <p class="note">期間中の都合のよい日時に、オンラインで受験できます。</p>
+      </div>
+      <div class="go"><a class="btn line" href="https://membership.waca.or.jp/course/ads-beginner-exam/" target="_blank" rel="noopener">試験日程を見る<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 12/9 上級広告 -->
+    <article class="row" data-type="ondemand">
+      <div class="date"><span class="md">12.09</span><span class="you">水</span><span class="time">開講</span></div>
+      <div class="main">
+        <span class="badge b-od">オンデマンド</span>
+        <h3>上級ウェブ広告マネージャー 講座</h3>
+        <p class="meta">12/9（水）開講　｜　動画・スライドで学ぶオンデマンド形式（ライブ講義なし）</p>
+        <p class="note">レポート締切：12/24、1/7、1/21、2/4、2/18、3/4（各木曜）</p>
+        <p class="price">88,000円<small>税込</small></p>
+      </div>
+      <div class="go"><a class="btn" href="https://membership.waca.or.jp/course/uncategorized/57038/" target="_blank" rel="noopener">詳細を見る<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 12/20 GA4 -->
+    <article class="row" data-type="course">
+      <div class="date"><span class="md">12.20</span><span class="you">日</span><span class="time">13:00–16:30</span></div>
+      <div class="main">
+        <span class="badge b-course">講座</span>
+        <h3>Googleアナリティクス4 講座</h3>
+        <p class="meta">オンライン（Zoom）　｜　講師：木口 祐一　｜　主催：ウェブブリッジ合同会社</p>
+        <p class="price">33,000円<small>税込</small></p>
+      </div>
+      <div class="go"><a class="btn" href="https://membership.waca.or.jp/course/seminar-ga4/65560/" target="_blank" rel="noopener">申し込む<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 12/26 認定講座 -->
+    <article class="row" data-type="course">
+      <div class="date"><span class="md">12.26</span><span class="you">土</span><span class="time">13:00–16:10</span></div>
+      <div class="main">
+        <span class="badge b-course">講座</span>
+        <h3>ウェブ解析士 認定講座（12月最終回）</h3>
+        <p class="meta">オンライン（Zoom）　｜　講師：山内 真由美　｜　途中休憩10分</p>
+        <p class="note">申込者限定で、公式テキストを20％オフ（4,400円 → 3,520円）で購入できるクーポンあり。</p>
+      </div>
+      <div class="go"><a class="btn" href="https://membership.waca.or.jp/course/lecture-wac/61408/" target="_blank" rel="noopener">申し込む<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 12/26 上級1 -->
+    <article class="row" data-type="course">
+      <div class="date"><span class="md">12.26</span><span class="you">土</span><span class="time">10:00–12:00</span></div>
+      <div class="main">
+        <span class="badge b-course">講座</span>
+        <h3>上級ウェブ解析士 認定講座</h3>
+        <p class="meta">オンライン（Zoom）　｜　講師：白川 翔太　｜　主催：合同会社SIAORB</p>
+        <p class="price">88,000円<small>税込／合格後14日以内の申込は8,800円割引</small></p>
+      </div>
+      <div class="go"><a class="btn" href="https://membership.waca.or.jp/course/lecture-swac/64721/" target="_blank" rel="noopener">申し込む<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 12/26 上級2 -->
+    <article class="row" data-type="course">
+      <div class="date"><span class="md">12.26</span><span class="you">土</span><span class="time">10:00–12:00</span></div>
+      <div class="main">
+        <span class="badge b-course">講座</span>
+        <h3>上級ウェブ解析士 認定講座</h3>
+        <p class="meta">オンライン（Google Meet）　｜　講師：佐々木 亨　｜　主催：DigimaPartners</p>
+        <p class="price">88,000円<small>税込／合格後14日以内の申込は8,800円割引</small></p>
+      </div>
+      <div class="go"><a class="btn" href="https://membership.waca.or.jp/course/uncategorized/65931/" target="_blank" rel="noopener">申し込む<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 12/26 SNS -->
+    <article class="row" data-type="course">
+      <div class="date"><span class="md">12.26</span><span class="you">土</span><span class="time">13:00–17:00</span></div>
+      <div class="main">
+        <span class="badge b-course">講座＋認定試験</span>
+        <h3>初級SNSマネージャー養成講座</h3>
+        <p class="meta">オンライン（Zoom）　｜　講師：小野寺 翼　｜　同日に認定試験を実施</p>
+        <p class="price">33,000円<small>税込</small></p>
+      </div>
+      <div class="go"><a class="btn" href="https://membership.waca.or.jp/course/sns-beginner/63732/" target="_blank" rel="noopener">申し込む<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 12/27 上級3 -->
+    <article class="row" data-type="course">
+      <div class="date"><span class="md">12.27</span><span class="you">日</span><span class="time">10:00–12:00</span></div>
+      <div class="main">
+        <span class="badge b-course">講座</span>
+        <h3>上級ウェブ解析士 認定講座</h3>
+        <p class="meta">オンライン（Google Meet）　｜　講師：佐々木 亨　｜　主催：DigimaPartners</p>
+        <p class="price">88,000円<small>税込／合格後14日以内の申込は8,800円割引</small></p>
+      </div>
+      <div class="go"><a class="btn" href="https://membership.waca.or.jp/course/uncategorized/65930/" target="_blank" rel="noopener">申し込む<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 12/27 GA4 -->
+    <article class="row" data-type="course">
+      <div class="date"><span class="md">12.27</span><span class="you">日</span><span class="time">13:00–16:30</span></div>
+      <div class="main">
+        <span class="badge b-course">講座</span>
+        <h3>Googleアナリティクス4 講座</h3>
+        <p class="meta">オンライン（Zoom）　｜　講師：木口 祐一　｜　主催：ウェブブリッジ合同会社</p>
+        <p class="price">33,000円<small>税込</small></p>
+      </div>
+      <div class="go"><a class="btn" href="https://membership.waca.or.jp/course/seminar-ga4/65561/" target="_blank" rel="noopener">申し込む<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 12/28 GA4 -->
+    <article class="row" data-type="course">
+      <div class="date"><span class="md">12.28</span><span class="you">月</span><span class="time">13:00–16:30</span></div>
+      <div class="main">
+        <span class="badge b-course">講座</span>
+        <h3>Googleアナリティクス4 講座</h3>
+        <p class="meta">オンライン（Zoom）　｜　講師：木口 祐一　｜　主催：ウェブブリッジ合同会社</p>
+        <p class="price">33,000円<small>税込</small></p>
+      </div>
+      <div class="go"><a class="btn" href="https://membership.waca.or.jp/course/seminar-ga4/65562/" target="_blank" rel="noopener">申し込む<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 1/17 SC -->
+    <article class="row" data-type="course">
+      <div class="date"><span class="md">01.17</span><span class="you">日</span><span class="time">10:00–12:00</span></div>
+      <div class="main">
+        <span class="badge b-course">講座（2日間）</span>
+        <h3>ストラクチャード・コンサルタント 2日目</h3>
+        <p class="meta">12/13（日）Day1 ＋ 1/17（日）Day2　｜　オンライン（Zoom）　｜　講師：積 高之・大野 貢</p>
+        <p class="note">2日間で1講座です。お申し込みは12/11（金）18:00まで。</p>
+      </div>
+      <div class="go"><a class="btn" href="https://membership.waca.or.jp/course/seminar-expert/65837/" target="_blank" rel="noopener">申し込む<span class="arw">→</span></a></div>
+    </article>
+
+    <!-- 1/21 SNS -->
+    <article class="row" data-type="course">
+      <div class="date"><span class="md">01.21</span><span class="you">木</span><span class="time">09:00–13:00</span></div>
+      <div class="main">
+        <span class="badge b-course">講座＋認定試験</span>
+        <h3>初級SNSマネージャー養成講座</h3>
+        <p class="meta">オンライン（Zoom）　｜　講師：井水 朋子　｜　主催：株式会社エスファクトリー</p>
+        <p class="price">33,000円<small>税込</small></p>
+      </div>
+      <div class="go"><a class="btn" href="https://membership.waca.or.jp/course/uncategorized/66030/" target="_blank" rel="noopener">申し込む<span class="arw">→</span></a></div>
+    </article>
+
+  </div>
+
+  <p class="more-note">1月後半以降の日程は、決まり次第 <a href="https://membership.waca.or.jp/course/" target="_blank" rel="noopener">講座・試験一覧</a> に追加されます。</p>
+
+  <!-- ===== オンデマンド ===== -->
+  <div class="sec-head">
+    <span class="kicker">ON DEMAND ／ いつでも</span>
+    <h2>日程を選ばずに<em>受けられる</em></h2>
+    <p class="desc">申し込みから2〜3営業日で受講開始。好きな時間に進められます。</p>
+  </div>
+
+  <div class="od">
+    <div class="od-card">
+      <span class="k">EXPERT</span>
+      <h3>Googleタグマネージャー 講座</h3>
+      <p>デモ環境を使いながら、タグの設計と計測の実装を実践的に学びます。</p>
+      <p class="price">33,000円（税込）</p>
+      <a class="btn line" href="https://membership.waca.or.jp/course/seminar-gtm/53300/" target="_blank" rel="noopener">詳細を見る<span class="arw">→</span></a>
+    </div>
+    <div class="od-card">
+      <span class="k">CERTIFICATION</span>
+      <h3>ウェブ解析士 認定講座</h3>
+      <p>公式テキストに準拠した講義を、ご自身のペースで。試験対策の入口に。</p>
+      <p class="price">受講料は申込ページでご確認ください</p>
+      <a class="btn line" href="https://membership.waca.or.jp/course/lecture-wac/" target="_blank" rel="noopener">日程を見る<span class="arw">→</span></a>
+    </div>
+    <div class="od-card">
+      <span class="k">ADVANCED</span>
+      <h3>上級ウェブ広告マネージャー 講座</h3>
+      <p>12/9開講。6章のレポートを提出し、すべて合格で認定されます。</p>
+      <p class="price">88,000円（税込）</p>
+      <a class="btn line" href="https://membership.waca.or.jp/course/uncategorized/57038/" target="_blank" rel="noopener">詳細を見る<span class="arw">→</span></a>
+    </div>
+  </div>
+
+  <!-- ===== 価格改定 ===== -->
+  <div class="pricebox">
+    <div class="txt">
+      <h3>2027年から、受験料と受講料が変わります。</h3>
+      <p>
+        ウェブ解析士 認定試験は、事前課題レポート（10分アクション／アクセス解析＆生成AI活用レポート）とオンライン講習が加わり、内容と価格が刷新されます。
+        2026年中のお申し込みは、現行の価格・現行の出題範囲が適用されます。
+      </p>
+      <p class="fine">※ 金額は税込。掲載内容は2026年12月3日時点のものです。</p>
+    </div>
+    <ul class="plist">
+      <li class="big"><span class="nm">ウェブ解析士 認定試験</span><span class="pr"><span class="old">17,600円</span> → <span class="new">28,600円</span></span></li>
+      <li><span class="nm">上級ウェブ解析士 認定講座</span><span class="pr"><span class="old">88,000円</span> → <span class="new">132,000円</span></span></li>
+      <li><span class="nm">ウェブ解析士 認定講座</span><span class="pr"><span class="new">11,000円</span></span></li>
+      <li><span class="nm">公式テキスト</span><span class="pr"><span class="new">4,400円</span></span></li>
+    </ul>
+  </div>
+
+  <!-- ===== 申込の流れ ===== -->
+  <div class="sec-head">
+    <span class="kicker">HOW TO APPLY</span>
+    <h2>申し込みは、<em>3ステップ</em>。</h2>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <div class="num">1</div>
+      <h3>日程を選ぶ</h3>
+      <p>このページの一覧から、都合のつく日を選びます。オンライン中心なので、移動は不要です。</p>
+    </div>
+    <div class="step">
+      <div class="num">2</div>
+      <h3>申込ページで手続き</h3>
+      <p>各日程の「申し込む」から会員サイトへ。クレジットカードまたは銀行振込（事前支払）で決済します。</p>
+    </div>
+    <div class="step">
+      <div class="num">3</div>
+      <h3>案内メールを確認</h3>
+      <p>申込・支払いの完了後、協会から受講案内が届きます。テキストと日程を確認して当日を迎えます。</p>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="org">一般社団法人 ウェブ解析士協会</p>
+      <p class="fine">掲載内容は2026年12月3日時点の情報です。日程・料金は変更になる場合があります。最新の内容は各申込ページでご確認ください。</p>
+    </div>
+    <div class="links">
+      <a href="https://membership.waca.or.jp/course/" target="_blank" rel="noopener">講座・試験一覧</a>
+      <a href="https://www.waca.or.jp/" target="_blank" rel="noopener">協会サイト</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // ティッカーを2周分に複製（継ぎ目なし）
+  var track = document.getElementById('ticker');
+  track.innerHTML += track.innerHTML;
+
+  // 締切カウントダウン（JST固定）
+  var el = document.getElementById('countdown');
+  var deadline = new Date(el.dataset.deadline).getTime();
+  function pad(n){ return String(n).padStart(2,'0'); }
+  var timer;
+  function tick(){
+    var diff = deadline - Date.now();
+    if (diff <= 0){ el.innerHTML = '受付を終了しました'; clearInterval(timer); return; }
+    var d = Math.floor(diff / 86400000);
+    var h = Math.floor(diff % 86400000 / 3600000);
+    var m = Math.floor(diff % 3600000 / 60000);
+    el.innerHTML = '締切まで <b>' + d + '</b> 日 <b>' + pad(h) + '</b>:<b>' + pad(m) + '</b>';
+  }
+  tick(); timer = setInterval(tick, 30000);
+
+  // 絞り込み
+  var chips = [].slice.call(document.querySelectorAll('.chip'));
+  var rows = [].slice.call(document.querySelectorAll('#timetable .row'));
+  var countEl = document.getElementById('count');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', String(c === chip)); });
+      var f = chip.dataset.filter, shown = 0;
+      rows.forEach(function(row){
+        var hit = (f === 'all') || (row.dataset.type === f);
+        row.hidden = !hit;
+        if (hit) shown++;
+      });
+      countEl.textContent = shown + '件';
+    });
+  });
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
